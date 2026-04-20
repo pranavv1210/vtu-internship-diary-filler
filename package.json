@@ -1,0 +1,10 @@
+{
+  "name": "vtu-internship-diary-filler",
+  "private": true,
+  "scripts": {
+    "start": "node internship_diary_playwright.js"
+  },
+  "dependencies": {
+    "playwright": "^1.59.1"
+  }
+}

@@ -1,0 +1,4 @@
+node_modules/
+chrome-debug-profile/
+__pycache__/
+*.log
